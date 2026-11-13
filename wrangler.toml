@@ -1,0 +1,9 @@
+#:schema node_modules/wrangler/config-schema.json
+# Cloudflare Workers 배포 설정 — 정적 파일(dist/)만 올린다 (서버 코드 없음).
+# 배포: npm run deploy  (빌드 후 업로드)
+name = "physics-lab"
+compatibility_date = "2026-09-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
