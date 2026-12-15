@@ -73,12 +73,12 @@ body.lite .glass { transform: none !important; }
 .dock > .g-body { display: flex; gap: 8px; padding: 10px; overflow-x: auto; scrollbar-width: thin; }
 .tile { flex: none; width: 104px; height: 104px; border: none; cursor: pointer; border-radius: 18px; padding: 0; text-align: left;
   box-shadow: 0 6px 16px -6px rgba(15, 23, 42, .35); }
-.tile > .g-body { display: flex; flex-direction: column; height: 100%; padding: 10px; }
+.tile > .g-body { display: flex; flex-direction: column; height: 100%; padding: 9px 10px 8px; }
 .tile > .g-tint { background: linear-gradient(160deg, rgba(255, 255, 255, .78), rgba(255, 255, 255, .42)); }
 .tile::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 0; height: 3px; border-radius: 3px; background: var(--c); z-index: 4; opacity: .85; }
 .tile:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px) scale(1.06);
   box-shadow: 0 18px 30px -10px rgba(15, 23, 42, .45); }
-.tile-icon { font-size: 28px; line-height: 1; filter: drop-shadow(0 3px 3px rgba(15, 23, 42, .25)); }
+.tile-icon { font-size: 24px; line-height: 1; filter: drop-shadow(0 3px 3px rgba(15, 23, 42, .25)); }
 .tile-no { margin-top: auto; font-size: 10.5px; font-weight: 800; color: var(--c); letter-spacing: .05em; }
 .tile-title { font-size: 12.5px; font-weight: 700; line-height: 1.25; word-break: keep-all; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
@@ -200,6 +200,7 @@ kbd { display: inline-block; min-width: 24px; text-align: center; padding: 2px 7
   .station-tag { display: none; }
   .tile { width: 88px; height: 92px; }
   .tile-title { font-size: 11.5px; }
+  .tile-icon { font-size: 20px; }
 }
 
 /* 이름표 보이기 규칙 */
